@@ -1,0 +1,11 @@
+{
+  "name": "worktree-plugin",
+  "displayName": "Git Worktree PR Automation",
+  "description": "Create a git worktree off a base branch, work in it, then push and open a PR back into that base branch.",
+  "version": "1.0.0",
+  "author": {
+    "name": "ji-hyup",
+    "email": "crystarvision.dev@gmail.com"
+  },
+  "license": "MIT"
+}

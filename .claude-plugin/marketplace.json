@@ -1,0 +1,15 @@
+{
+  "name": "worktree-tools",
+  "owner": {
+    "name": "ji-hyup",
+    "email": "crystarvision.dev@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "worktree-plugin",
+      "source": "./plugins/worktree-plugin",
+      "description": "Create a git worktree off a base branch, work in it, then push and open a PR back into that base branch.",
+      "version": "1.0.0"
+    }
+  ]
+}
