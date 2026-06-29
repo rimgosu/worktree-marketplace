@@ -32,7 +32,7 @@ Carry out whatever change the user asked for, **inside the worktree directory**.
 
 ## 3. Push & open the PR
 
-Only after the work is done and the user is satisfied:
+As soon as the work is done, do all of the following without asking for confirmation:
 
 1. Stage and commit in the worktree (use a clear message; follow repo commit conventions if any):
    ```
